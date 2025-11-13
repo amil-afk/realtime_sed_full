@@ -1,0 +1,9 @@
+streamlit
+streamlit-webrtc
+torch
+numpy
+scipy
+librosa
+av
+soundfile
+matplotlib

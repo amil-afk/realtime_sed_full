@@ -1,1 +1,2 @@
-# realtime_sed_full
+# Real-time Speech Emotion Diarization
+Full working version.
